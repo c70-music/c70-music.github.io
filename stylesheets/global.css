@@ -33,7 +33,7 @@ header {
     width: 33%;
 }
 .site-header a:hover {
-    background-color: var(--color-highlight);
+    text-decoration: underline;
 }
 
 header button {
@@ -101,11 +101,6 @@ nav.site-nav ul li a {
     text-align: center;
     text-decoration: none;
     padding: 0 0 0 0 ;
-}
-
-nav.site-nav ul li a:hover {
-    background-color: var(--color-highlight);
-    /* border: 0.25rem solid var(--color-fg); */
 }
 
 .centered {
