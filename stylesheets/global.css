@@ -117,3 +117,6 @@ nav.site-nav ul li a:hover {
 .blog-post {
     margin: 0 3vmax 0 3vmax;
 }
+.blog-post p {
+    font-size: 2vmax;
+}
